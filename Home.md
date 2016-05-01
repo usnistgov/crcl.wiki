@@ -6,4 +6,4 @@ This repository contains the reference documentation in doc/REFERENCE.md. XML Sc
 
 This wiki provides some quick related How-Tos.
 
-* How to install Java 8 on Ubuntu Linux.
+* [How to install Java 8 on Ubuntu Linux](https://github.com/usnistgov/crcl/wiki/How-to-install-Java-8-on-Ubuntu-Linux.)
