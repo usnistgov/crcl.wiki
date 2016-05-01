@@ -1,6 +1,6 @@
 
 
-There are three editions of Java. Standard Edition (SE), Enterprise Edition(EE),  and Micro Edition(ME). None of the code in CRCL works with or requires Java ME. Most of the code only requires Java SE. The Vaadin Web-Server uses Java EE, but maven will automatically download an implementation of Java EE (either Jetty or Tomcat )  when needed. Java EE depends or Java SE. It is assumed most users of CLRL Java tools will only need to download Java SE. However if you plan to work on the Vaadin Web-Server you will probably want the version of Netbeans or Eclipse that includes Enterprise Edition support.
+There are three editions of Java. Standard Edition (SE), Enterprise Edition(EE),  and Micro Edition(ME). None of the code in CRCL works with or requires Java ME. Most of the code only requires Java SE. The Vaadin Web-Server uses Java EE, but maven will automatically download an implementation of Java EE (either Jetty or Tomcat )  when needed. Java EE depends on Java SE. It is assumed most users of CLRL Java tools will only need to download Java SE. However if you plan to work on the Vaadin Web-Server you will probably want the version of Netbeans or Eclipse that includes Enterprise Edition support.
 
 There are two types of Java SE installations. The Java Runtime Environment(JRE) and Java Developers Kit(JDK).
 The JRE allows non developers to run Java programs. The JDK includes or depends on the JRE and adds a number of
