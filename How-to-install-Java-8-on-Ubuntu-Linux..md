@@ -54,11 +54,11 @@ If you do not have sudo apt-get privileges on your system you can download a tar
 2. Click either the Java Download, or the Netbeans with JDK 8 button.
 3. Click the "Accept the License" button.
 4. Download the appropriate file. (See below for more info.)
-5. Extract the files with tar -xzf. (eg  tar -xzf ~/Downloads/jdk-8u92-linux-i586.tar.gz )
+5. Extract the files with tar -xzf. (eg  `tar -xzf ~/Downloads/jdk-8u92-linux-i586.tar.gz` ) or run the installer script if you chose the Netbeans with JDK option ( eg  `sh ~/Downloads/jdk-8u91-nb-8_1-linux-i586.sh` ).
 
 Note: There may be multiple versions on the web-site. (Currently updates 91 and 92 are both listed.) Either version should be fine for CRLC tools. 
 
-If you have a 32-bit system you will want an archive ending with -linux-i586.tar.gz. If you have a 64-bit system then you may still be able to use the version for 32-bit systems but will probably want the archive ending in -linux-x64.tar.gz. If you want direct interoperability between Java and C/C++ compiler then either both must be 64-bit or both must be 32 bit.
+If you have a 32-bit system you will want an archive ending with `-linux-i586.tar.gz`. If you have a 64-bit system then you may still be able to use the version for 32-bit systems but will probably want the archive ending in `-linux-x64.tar.gz`. If you want direct interoperability between Java and C/C++ compiler then either both must be 64-bit or both must be 32 bit.
 
 # Environment Variables
 
