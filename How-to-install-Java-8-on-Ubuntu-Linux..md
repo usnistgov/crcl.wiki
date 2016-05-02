@@ -4,7 +4,7 @@ There are three editions of Java. Standard Edition (SE), Enterprise Edition(EE),
 
 There are two types of Java SE installations. The Java Runtime Environment(JRE) and Java Developers Kit(JDK).
 The JRE allows non developers to run Java programs. The JDK includes or depends on the JRE and adds a number of
-additional tools needed for building, debugging and monitoring Java programs. It is assumed that user of the CRCL Java tools should get/have the JDK.
+additional tools needed for building, debugging and monitoring Java programs. Although some CRCL Java tools could be used with Java 7 or only the JRE, installing the Java 8 JDK is recommended.
 
 You may wish to check that you already have the Java 8 JDK installed.
 Run the command:
